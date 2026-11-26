@@ -1,0 +1,27 @@
+apiVersion: v1
+entries:
+  valeria-one:
+  - apiVersion: v2
+    appVersion: 0.67.0
+    created: "2026-11-26T13:37:31.627674921Z"
+    description: Valeria One — open-source, self-hosted all-in-one business back office
+      (website, online store, bookings, CRM, invoicing, gift cards, optional AI assistant).
+    digest: 92334b733ab912557d3648702404eacac9512e770c73085a7c599d3bfaa0c343
+    home: https://github.com/valeriaone/valeria-one
+    keywords:
+    - business
+    - crm
+    - invoicing
+    - website
+    - self-hosted
+    maintainers:
+    - name: valAI
+      url: https://valai.mx
+    name: valeria-one
+    sources:
+    - https://github.com/valeriaone/valeria-one
+    type: application
+    urls:
+    - https://valeriaone.github.io/helm-charts/valeria-one-1.0.0.tgz
+    version: 1.0.0
+generated: "2026-11-26T13:37:31.626885322Z"
